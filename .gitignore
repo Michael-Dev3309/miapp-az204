@@ -1,0 +1,9 @@
+# PowerShell
+@"
+bin/
+obj/
+publish/
+*.zip
+.vs/
+appsettings.Development.json
+"@ | Out-File -Encoding utf8 .gitignore
